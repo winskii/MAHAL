@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For my Baby ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #480b20, #9e203c, #17432d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    color: white;
+}
+
+/* Christmas decorations */
+.decoration {
+    position: fixed;
+    font-size: 28px;
+    animation: float 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.d1 { top: 8%; left: 8%; }
+.d2 { top: 15%; right: 10%; animation-delay: 1s; }
+.d3 { bottom: 12%; left: 12%; animation-delay: 2s; }
+.d4 { bottom: 10%; right: 12%; animation-delay: 1.5s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Falling snow */
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 450px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    margin: 25px 0;
+}
+
+.flowers {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 34px;
+    color: #ffe2b8;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #ffe8e8;
+}
+
+.tree {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+/* Button */
+button {
+    border: none;
+    background: #f5d5a7;
+    color: #64172a;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* Letter with bouquet background */
+.letter {
+    display: none;
+
+    background:
+        linear-gradient(
+            rgba(255, 250, 240, 0.88),
+            rgba(255, 250, 240, 0.88)
+        ),
+        url("https://marketplace.canva.com/EAG5NXsljL8/1/0/1600w/canva-red-and-green-floral-traditional-linktree-background-1jLeA3vbGQQ.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #56313a;
+    border: 3px solid #e8c5a0;
+    border-radius: 18px;
+    padding: 25px 22px;
+    margin-top: 25px;
+    text-align: left;
+    animation: openLetter 0.8s ease;
+}
+
+@keyframes openLetter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter h2 {
+    color: #a52842;
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+.letter p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.signature {
+    text-align: right;
+    color: #a52842;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #ffe2e2;
+}
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .letter {
+        padding: 22px 17px;
+    }
+
+    .letter h2 {
+        font-size: 22px;
+    }
+
+    .letter p {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Christmas Decorations -->
+<div class="decoration d1">🌹</div>
+<div class="decoration d2">🎄</div>
+<div class="decoration d3">🌸</div>
+<div class="decoration d4">✨</div>
+
+<!-- Main Content -->
+<div class="container">
+
+    <div class="flowers">🌹 🌷 🌹</div>
+
+    <h1>Merry Christmas!</h1>
+
+    <p class="subtitle">
+        A little Christmas surprise<br>
+        made especially for you. ❤️
+    </p>
+
+    <div class="tree">🎄</div>
+
+    <p class="subtitle">
+        I have something special to tell you...
+    </p>
+
+    <button onclick="openLetter()" id="readBtn">
+        💌 READ MY LETTER
+    </button>
+
+    <!-- Christmas Letter -->
+    <div class="letter" id="letter">
+
+        <h2>Merry Christmas, Baby! ❤️</h2>
+
+        <p>
+            To my special girl,
+        </p>
+
+        <p>
+            Merry Christmas, my Baby! I hope your Christmas
+            is filled with happiness, peace, and beautiful
+            moments.
+        </p>
+
+        <p>
+            Gusto ko lang sabihin na how thankful I am to have you
+            in my life. You make ordinary days more special,
+            and your presence is one of the things I am
+            grateful for.
+        </p>
+
+        <p>
+            This Christmas, wish ko para sayo is endless happiness,
+            good health, and success in everything you do.
+            May all your dreams slowly come true.
+        </p>
+
+        <p>
+            No matter how simple or grand this Christmas
+            may be, I hope you always remember how special
+            you are to me.
+        </p>
+
+        <p>
+            Thank you for being part of my life.
+            I hope we can create more beautiful memories
+            together.
+        </p>
+
+        <p>
+            MAHAL NA MAHAL KITA MY BABY ❤️
+            wag tayong magsasawa sa isa't isa sa mga tampohan,
+            away, at iba pang di magandang nangyayari satin.
+            Lagi lang po nating isipin na part lang yan ng love natin.
+        </p>
+
+        <p>
+            I love you so much, my Baby! ❤️
+            Araw-araw po kitang pipiliin kahit anong mangyari.
+        </p>
+
+        <p>
+            Once again, Merry Christmas!
+            I love you! ❤️
+        </p>
+
+        <div class="signature">
+            With love,<br>
+            Win ❤️
+        </div>
+
+    </div>
+
+    <div class="footer">
+        PARA LANG TO SA BABAENG MAHAL KO❤️
+    </div>
+
+</div>
+
+<script>
+
+// Open the Christmas letter
+function openLetter() {
+
+    let letter = document.getElementById("letter");
+    let button = document.getElementById("readBtn");
+
+    letter.style.display = "block";
+    button.style.display = "none";
+
+    // Scroll to the letter
+    setTimeout(function() {
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }, 100);
+}
+
+// Create falling snowflakes
+for (let i = 0; i < 35; i++) {
+
+    let snow = document.createElement("div");
+
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration =
+        (Math.random() * 5 + 5) + "s";
+
+    snow.style.animationDelay =
+        Math.random() * 5 + "s";
+
+    snow.style.fontSize =
+        (Math.random() * 12 + 10) + "px";
+
+    document.body.appendChild(snow);
+}
+
+</script>
+
+</body>
+</html>
